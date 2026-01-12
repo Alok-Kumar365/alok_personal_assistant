@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>alok presents - Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="wave-bg">
+        <div class="wave"></div>
+        <div class="wave"></div>
+        <div class="wave"></div>
+    </div>
+
+    <div class="tri-bg">
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+        <div class="triangle"></div>
+    </div>
+
+    <!-- History Controls -->
+    <div class="history-controls">
+        <button id="history-btn" title="View History"><i class="fas fa-history"></i></button>
+        <div id="history-panel" class="history-panel hidden">
+            <div class="history-header">
+                <h3>Saved History</h3>
+                <button id="close-history" class="close-btn">&times;</button>
+            </div>
+            <div id="history-content" class="history-content"></div>
+            <button id="clear-history-btn" class="delete-btn">Delete History</button>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="header">
+            <h1>ALOK K <span class="ai-badge">AI</span></h1>
+            <p id="status">System Idle</p>
+        </div>
+
+        <div class="chat-area" id="chat-area">
+            <!-- Messages will appear here -->
+            <div class="message bot-message">Hello, I am Alok K AI. How can I help you today?</div>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="text-input" placeholder="Type a command..." style="padding: 20px; border-radius: 25px; border: none; width: 300px; margin-right: 10px;">
+            <button id="send-btn" style="padding: 10px 15px; border-radius: 50%; border: none; cursor: pointer; background: white; margin-right: 10px;"><i class="fas fa-paper-plane"></i></button>
+            <button id="talk-btn" class="mic-btn">
+                <i class="fas fa-microphone"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
